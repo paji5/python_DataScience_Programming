@@ -1,0 +1,1 @@
+#comapre to database (ex males of 2 class ) using a two sample 1-test 6
